@@ -18,6 +18,8 @@ fn main() {
         println!("{:?}", generate_character())
     }
     
+    println!("Press Enter to quit!");
+    let _ = io::stdin().read_line(&mut String::new()); 
 }
 
 fn generate_score() -> i8{
